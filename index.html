@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mindset - Transform Your Mind, Transform Your Life</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="container">
+            <a href="#home" class="logo">MINDSET</a>
+            <ul>
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#motivation">Motivation</a></li>
+                <li><a href="#principles">Principles</a></li>
+                <li><a href="#journey">Journey</a></li>
+                <li><a href="#habits">Habits</a></li>
+                <li><a href="#testimonials">Stories</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <h1>MINDSET</h1>
+            <p class="tagline">Your Mind Determines Your Reality</p>
+            <p class="description">
+                Transform your thinking, unlock your potential, and achieve extraordinary success. 
+                Your mindset is your most powerful asset. Master it, and you master your destiny.
+            </p>
+            <button class="cta-button" onclick="document.getElementById('about').scrollIntoView({behavior: 'smooth'})">
+                Start Your Journey
+            </button>
+            <div class="scroll-indicator">↓</div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <h2>What is Mindset?</h2>
+            <p class="subtitle">Understanding the Foundation of Success</p>
+            
+            <div class="about-content">
+                <div class="about-image">
+                    🧠💡⚡
+                </div>
+                <div class="about-text">
+                    <h3>Your Thoughts Shape Your Reality</h3>
+                    <p>
+                        Mindset is the collection of beliefs, attitudes, and perceptions you hold about yourself, the world, and your capabilities. 
+                        It's the lens through which you interpret every experience and challenge in your life.
+                    </p>
+                    <p>
+                        According to research by pioneering psychologist Carol Dweck, your mindset determines whether you view challenges as obstacles or opportunities. 
+                        It influences your resilience, motivation, and ultimately, your success in all areas of life.
+                    </p>
+                    <p>
+                        A powerful mindset is not something you're born with—it's something you cultivate through intentional practice, 
+                        consistent discipline, and a commitment to continuous growth.
+                    </p>
+
+                    <div class="mindset-types">
+                        <div class="mindset-type">
+                            <h4>🔥 Growth Mindset</h4>
+                            <p>Belief that abilities can be developed through dedication and hard work. Embraces challenges, learns from failure, and sees effort as the path to mastery.</p>
+                        </div>
+                        <div class="mindset-type">
+                            <h4>🚫 Fixed Mindset</h4>
+                            <p>Belief that abilities are static and unchangeable. Avoids challenges, gives up easily, and views failure as permanent reflection of ability.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Daily Motivation Section -->
+    <section id="motivation" class="motivation section">
+        <div class="container">
+            <h2>Daily Motivation</h2>
+            <p class="subtitle">Inspire Your Mind Every Single Day</p>
+            
+            <div class="quote-container">
+                <div class="quote-text" id="quoteText">
+                    "The only way to do great work is to love what you do."
+                </div>
+                <div class="quote-author" id="quoteAuthor">— Steve Jobs</div>
+                <div class="quote-nav">
+                    <button onclick="previousQuote()">← Previous</button>
+                    <button onclick="nextQuote()">Next →</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Principles -->
+    <section id="principles" class="principles section">
+        <div class="container">
+            <h2>Success Principles</h2>
+            <p class="subtitle">The Pillars of Achievement</p>
+            
+            <div class="principles-grid">
+                <div class="principle-card">
+                    <div class="principle-icon">💪</div>
+                    <h3>Discipline</h3>
+                    <p>
+                        Discipline is the bridge between goals and accomplishment. It's doing what needs to be done, 
+                        even when you don't feel like doing it. Consistency wins.
+                    </p>
+                </div>
+
+                <div class="principle-card">
+                    <div class="principle-icon">🎯</div>
+                    <h3>Focus</h3>
+                    <p>
+                        Focus is power. In a world of distractions, the ability to concentrate on what truly matters is your competitive advantage. 
+                        Master your attention.
+                    </p>
+                </div>
+
+                <div class="principle-card">
+                    <div class="principle-icon">🔁</div>
+                    <h3>Consistency</h3>
+                    <p>
+                        Small actions, repeated consistently over time, produce extraordinary results. Success is built through daily habits, 
+                        not overnight breakthroughs.
+                    </p>
+                </div>
+
+                <div class="principle-card">
+                    <div class="principle-icon">👑</div>
+                    <h3>Confidence</h3>
+                    <p>
+                        Confidence is earned through achievement and self-belief. It's not arrogance—it's knowing you've prepared, 
+                        you're capable, and you can handle what comes.
+                    </p>
+                </div>
+
+                <div class="principle-card">
+                    <div class="principle-icon">🚀</div>
+                    <h3>Action</h3>
+                    <p>
+                        Thoughts and plans mean nothing without action. Success belongs to those who take bold, persistent action toward their goals. 
+                        Start now.
+                    </p>
+                </div>
+
+                <div class="principle-card">
+                    <div class="principle-icon">🧗</div>
+                    <h3>Growth</h3>
+                    <p>
+                        The mindset of continuous improvement is unstoppable. Embrace challenges as learning opportunities. 
+                        Never stop evolving.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Journey Timeline -->
+    <section id="journey" class="journey section">
+        <div class="container">
+            <h2>Your Journey to Success</h2>
+            <p class="subtitle">The Path Forward</p>
+            
+            <div class="journey-timeline">
+                <div class="journey-step">
+                    <div class="journey-step-number">1</div>
+                    <h3>🎯 Dream</h3>
+                    <p>Visualize your future. Define what success means to you. Dream big and boldly.</p>
+                </div>
+
+                <div class="journey-step">
+                    <div class="journey-step-number">2</div>
+                    <h3>📋 Plan</h3>
+                    <p>Break your dream into actionable steps. Create a roadmap. Strategy precedes success.</p>
+                </div>
+
+                <div class="journey-step">
+                    <div class="journey-step-number">3</div>
+                    <h3>⚙️ Work</h3>
+                    <p>Execute with discipline and consistency. Put in the effort. Embrace the grind.</p>
+                </div>
+
+                <div class="journey-step">
+                    <div class="journey-step-number">4</div>
+                    <h3>🏆 Achieve</h3>
+                    <p>Celebrate your success. Share your story. Pay it forward to inspire others.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Habits for Success -->
+    <section id="habits" class="habits section">
+        <div class="container">
+            <h2>Daily Habits for Success</h2>
+            <p class="subtitle">Build Your Foundation Daily</p>
+            
+            <div class="habits-grid">
+                <div class="habit-card">
+                    <div class="habit-icon">🌅</div>
+                    <div class="habit-content">
+                        <h3>Rise Early</h3>
+                        <p>Start your day before the world demands your attention. Morning hours are gold.</p>
+                    </div>
+                </div>
+
+                <div class="habit-card">
+                    <div class="habit-icon">💪</div>
+                    <div class="habit-content">
+                        <h3>Exercise Daily</h3>
+                        <p>A healthy body supports a powerful mind. Movement creates momentum.</p>
+                    </div>
+                </div>
+
+                <div class="habit-card">
+                    <div class="habit-icon">📚</div>
+                    <div class="habit-content">
+                        <h3>Learn Continuously</h3>
+                        <p>Read, listen, grow. Knowledge is power. Never stop expanding your mind.</p>
+                    </div>
+                </div>
+
+                <div class="habit-card">
+                    <div class="habit-icon">📝</div>
+                    <div class="habit-content">
+                        <h3>Journal & Reflect</h3>
+                        <p>Write down your thoughts, goals, and progress. Reflection accelerates growth.</p>
+                    </div>
+                </div>
+
+                <div class="habit-card">
+                    <div class="habit-icon">🧘</div>
+                    <div class="habit-content">
+                        <h3>Meditate & Mindfulness</h3>
+                        <p>Train your mind. Build mental clarity and emotional resilience.</p>
+                    </div>
+                </div>
+
+                <div class="habit-card">
+                    <div class="habit-icon">🎯</div>
+                    <div class="habit-content">
+                        <h3>Focus on Goals</h3>
+                        <p>Review your goals daily. Keep your vision clear. Progress happens with focus.</p>
+                    </div>
+                </div>
+
+                <div class="habit-card">
+                    <div class="habit-icon">🤝</div>
+                    <div class="habit-content">
+                        <h3>Build Relationships</h3>
+                        <p>Surround yourself with winners. Network. Collaborate. Rise together.</p>
+                    </div>
+                </div>
+
+                <div class="habit-card">
+                    <div class="habit-icon">🌙</div>
+                    <div class="habit-content">
+                        <h3>Rest & Recover</h3>
+                        <p>Sleep well, rest deeply. Recovery is where growth happens.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials / Success Stories -->
+    <section id="testimonials" class="testimonials section">
+        <div class="container">
+            <h2>From Our Community</h2>
+            <p class="subtitle">Real Stories of Mindset Transformation</p>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <p class="testimonial-text">
+                        "I transformed from a fixed mindset to a growth mindset, and it changed everything. 
+                        My career, my relationships, my confidence—all elevated. This is real."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">👨</div>
+                        <div class="author-info">
+                            <h4>Marcus Chen</h4>
+                            <p>CEO & Entrepreneur</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <p class="testimonial-text">
+                        "I was stuck for years until I realized my mindset was the problem. Once I changed how I thought, 
+                        everything became possible. Breakthrough achieved."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">👩</div>
+                        <div class="author-info">
+                            <h4>Sarah Mitchell</h4>
+                            <p>Founder & Artist</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <p class="testimonial-text">
+                        "The principles taught here aren't just theory—they work. Discipline, focus, consistency—
+                        I applied them and my life is unrecognizable. Best decision ever."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">👨</div>
+                        <div class="author-info">
+                            <h4>James Rodriguez</h4>
+                            <p>Athlete & Coach</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <p class="testimonial-text">
+                        "I learned that my potential is limitless if I believe it is. This community and these principles 
+                        changed my trajectory. I'm living my dreams now."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">👩</div>
+                        <div class="author-info">
+                            <h4>Emma Thompson</h4>
+                            <p>Designer & Creator</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <div class="final-cta">
+                <h3>Your Transformation Starts Now</h3>
+                <p>
+                    Don't wait another day. The only thing standing between you and your goals is your mindset. 
+                    Commit today to change how you think, and change your life.
+                </p>
+                <button class="cta-button" onclick="alert('Thank you for your commitment! Your journey begins now. 🚀')">
+                    Begin Your Transformation
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">🚀 MINDSET</div>
+                <div class="footer-message">
+                    Transform Your Mind, Transform Your Life
+                </div>
+                <div class="social-links">
+                    <a href="#" class="social-icon">f</a>
+                    <a href="#" class="social-icon">𝕏</a>
+                    <a href="#" class="social-icon">in</a>
+                    <a href="#" class="social-icon">📷</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 MINDSET. All rights reserved. | Dedicated to your growth and success.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
